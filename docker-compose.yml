@@ -1,0 +1,1 @@
+services:\n  web:\n    image: invalid-image-name-that-does-not-exist\n
